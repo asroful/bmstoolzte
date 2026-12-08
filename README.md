@@ -7,7 +7,7 @@ clang++ -std=c++17 -O2 -Wall -Wextra bms_tool_m2.cpp -o bms_tool_m2 -lpthread
 # Kompilasi mingw:
 g++ -std=c++17 -O2 -Wall -Wextra bms_tool_wm3.cpp -o bms_tool_wm3.exe
 
-
+# Aplikasi siap pakai ada di zip, download sesuai OS yang dipakai
 # Jalankan Aplikasi di terminal mac atau power shell windows (menggunakan config.ini di folder aktif)
 ./bms_tool
 
