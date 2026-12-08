@@ -14,7 +14,8 @@ g++ -std=c++17 -O2 -Wall -Wextra bms_tool_wm3.cpp -o bms_tool_wm3.exe
 # Atau tentukan path config.ini secara eksplisit
 ./bms_tool /path/ke/config.ini
 
-# versi 1: deteksi 1 unit baterai
-# versi 2: optimasi kecepatan membaca
-# versi m2: multi baterai di deteksi di awal start-up
-# versi m3: penggabungan pembacaan register, usb-serial stabil online, tampilan
+# versi 1: deteksi 1 unit baterai (mac)
+# versi 2: optimasi kecepatan membaca (mac)
+# versi m2: multi baterai di deteksi di awal start-up (mac)
+# versi m3: penggabungan pembacaan register, usb-serial stabil online, tampilan (mac)
+# versi wm3: versi m3 (windows)
