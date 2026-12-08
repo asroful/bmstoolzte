@@ -8,10 +8,10 @@ clang++ -std=c++17 -O2 -Wall -Wextra bms_tool_m2.cpp -o bms_tool_m2 -lpthread
 g++ -std=c++17 -O2 -Wall -Wextra bms_tool_wm3.cpp -o bms_tool_wm3.exe
 
 
-# Jalankan (menggunakan config.ini di folder aktif)
+# Jalankan Aplikasi di terminal mac atau power shell windows (menggunakan config.ini di folder aktif)
 ./bms_tool
 
-# Atau tentukan path config.ini secara eksplisit
+# Atau jalankan dengan disertakan lokasinya seperti berikut:
 ./bms_tool /path/ke/config.ini
 
 # versi 1: deteksi 1 unit baterai (mac)
