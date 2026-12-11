@@ -19,3 +19,4 @@ g++ -std=c++17 -O2 -Wall -Wextra bms_tool_wm3.cpp -o bms_tool_wm3.exe
 # versi m2: multi baterai di deteksi di awal start-up (mac)
 # versi m3: penggabungan pembacaan register, usb-serial stabil online, tampilan (mac)
 # versi wm3: versi m3 (windows)
+# versi m4: tambahan setting arus max discharge dan mode discharge
